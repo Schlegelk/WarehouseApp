@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="10.0" xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.gudang.controller.LoginController">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Login Aplikasi Gudang" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+    <TextField fx:id="txtUser" promptText="Username"/>
+    <PasswordField fx:id="txtPass" promptText="Password"/>
+    <Button text="Login" onAction="#loginAction"/>
+    <Label fx:id="lblStatus" textFill="red"/>
+</VBox>

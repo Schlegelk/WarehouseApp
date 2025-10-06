@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.gudang.controller.SupplierController">
+
+    <center>
+        <VBox spacing="10" alignment="CENTER">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <Label text="Manajemen Supplier"
+                   style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+            <TableView fx:id="tblSupplier" prefWidth="600" prefHeight="300">
+                <columns>
+                    <TableColumn fx:id="colKode" text="Kode" prefWidth="100"/>
+                    <TableColumn fx:id="colNama" text="Nama" prefWidth="150"/>
+                    <TableColumn fx:id="colAlamat" text="Alamat" prefWidth="200"/>
+                    <TableColumn fx:id="colTelepon" text="Telepon" prefWidth="120"/>
+                </columns>
+            </TableView>
+
+            <HBox spacing="10" alignment="CENTER">
+                <Button text="Tambah Supplier" onAction="#tambahSupplier"/>
+                <Button text="Edit Supplier" onAction="#editSupplier"/>
+                <Button text="Hapus Supplier" onAction="#hapusSupplier"/>
+            </HBox>
+        </VBox>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER" spacing="10" style="-fx-padding: 10;">
+            <Button text="⬅️ Kembali ke Menu Utama"
+                    onAction="#kembaliKeMenu"
+                    style="-fx-background-color: #dcdcdc; -fx-font-weight: bold;"
+                    prefWidth="250"/>
+        </HBox>
+    </bottom>
+</BorderPane>

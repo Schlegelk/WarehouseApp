@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15.0"
+      xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.gudang.controller.MenuController">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Menu Utama" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <Button text="Manajemen Barang" onAction="#openBarang" prefWidth="200"/>
+    <Button text="Manajemen Supplier" onAction="#openSupplier" prefWidth="200"/>
+
+</VBox>
